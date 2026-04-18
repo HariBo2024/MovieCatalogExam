@@ -1,0 +1,13 @@
+﻿using System.Text.Json.Serialization;
+
+namespace MovieCatalog.Models
+{
+    public class ApiResponseDto
+    {
+        [JsonPropertyName("msg")]
+        public string Msg { get; set; }
+
+        [JsonPropertyName("movie")]
+        public MovieDto Movie { get; set; } = new MovieDto();
+    }
+}
